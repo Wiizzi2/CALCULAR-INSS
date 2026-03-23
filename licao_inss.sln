@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "licao_inss", "licao_inss.csproj", "{484C9E15-367E-6FAA-1F10-5E30112F550A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{484C9E15-367E-6FAA-1F10-5E30112F550A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{484C9E15-367E-6FAA-1F10-5E30112F550A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{484C9E15-367E-6FAA-1F10-5E30112F550A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{484C9E15-367E-6FAA-1F10-5E30112F550A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {709369CE-5A7F-457D-865C-C7CFB26F46E4}
+	EndGlobalSection
+EndGlobal

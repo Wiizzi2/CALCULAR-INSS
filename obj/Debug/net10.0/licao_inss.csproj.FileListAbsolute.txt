@@ -1,0 +1,14 @@
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\bin\Debug\net10.0\licao_inss.exe
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\bin\Debug\net10.0\licao_inss.deps.json
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\bin\Debug\net10.0\licao_inss.runtimeconfig.json
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\bin\Debug\net10.0\licao_inss.dll
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\bin\Debug\net10.0\licao_inss.pdb
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\obj\Debug\net10.0\licao_inss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\obj\Debug\net10.0\licao_inss.AssemblyInfoInputs.cache
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\obj\Debug\net10.0\licao_inss.AssemblyInfo.cs
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\obj\Debug\net10.0\licao_inss.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\obj\Debug\net10.0\licao_inss.dll
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\obj\Debug\net10.0\refint\licao_inss.dll
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\obj\Debug\net10.0\licao_inss.pdb
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\obj\Debug\net10.0\licao_inss.genruntimeconfig.cache
+C:\Users\Gabriel\Documents\DS2\Terca\licao_inss\obj\Debug\net10.0\ref\licao_inss.dll
